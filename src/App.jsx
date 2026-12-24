@@ -88,7 +88,7 @@ export default function App() {
     <main className="shell">
       <section className="panel hero">
         <p className="eyebrow">Simple K8s demo</p>
-        <h1>Lista użytkowników</h1>
+        <h1>Lista użytkowników ArgoCD test no.1 </h1>
         <p className="subtitle">
           Lekki frontend React z prostym backendem Node.js. Dodawaj i usuwaj rekordy bez przeładowania strony.
         </p>
